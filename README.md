@@ -8,8 +8,6 @@
   <a href="mailto:vsgchowdary970@gmail.com"><img src="https://img.shields.io/badge/Email-141210?style=flat-square&logo=gmail&logoColor=E5A95C" alt="Email" /></a>
   &nbsp;
   <a href="https://www.instagram.com/vsg_chowdary/"><img src="https://img.shields.io/badge/Instagram-141210?style=flat-square&logo=instagram&logoColor=E5A95C" alt="Instagram" /></a>
-  &nbsp;
-  <a href="https://idea-arena-ai.vercel.app"><img src="https://img.shields.io/badge/IdeaArena_AI-141210?style=flat-square&logo=vercel&logoColor=E5A95C" alt="IdeaArena AI Live" /></a>
 </p>
 
 <br />
@@ -34,7 +32,7 @@ B.Tech **Data Science** student at **Sai University, Chennai** *(minor in Market
 
 - **IISc Bengaluru** — Selected participant, *CeNSE Summer School* (Centre for Nano Science and Engineering, June 2026)
 - **IIT Jammu & Kashmir** — Winter Research Internship
-- **Applied ML & Systems** — Road accident risk mapping *(~15% hotspot detection lift)* · IPL match prediction *(Random Forest & XGBoost)* · SQL/Python concurrent campus booking system · C election tallying engine
+- [**ClipVault 2.0**](https://github.com/Ganesh-970/clipvault) — Shipped a privacy-first Windows clipboard manager with SQLite FTS5 search, optional Tesseract OCR & local Ollama AI, AES-256-GCM encryption, and a standalone `.exe` release
 
 <br />
 
